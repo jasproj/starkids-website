@@ -381,20 +381,20 @@ section {
     font-size: 1.5rem;
 }
 
-/* Cambridge Section */
-.cambridge {
+/* method Section */
+.method {
     background: linear-gradient(135deg, #1A237E 0%, #283593 100%);
     color: var(--white);
 }
 
-.cambridge-content {
+.method-content {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 60px;
     align-items: center;
 }
 
-.cambridge-badge {
+.method-badge {
     background: rgba(255,255,255,0.1);
     backdrop-filter: blur(10px);
     padding: 30px;
@@ -410,35 +410,35 @@ section {
     opacity: 0.8;
 }
 
-.cambridge-badge h2 {
+.method-badge h2 {
     font-size: 2.5rem;
     margin: 10px 0;
     color: var(--yellow);
 }
 
-.cambridge-subtitle {
+.method-subtitle {
     font-size: 1.2rem;
     opacity: 0.9;
 }
 
-.cambridge-text h3 {
+.method-text h3 {
     font-size: 1.8rem;
     margin-bottom: 20px;
 }
 
-.cambridge-list {
+.method-list {
     list-style: none;
     padding-left: 0;
 }
 
-.cambridge-list li {
+.method-list li {
     padding: 15px 0;
     padding-left: 35px;
     position: relative;
     border-bottom: 1px solid rgba(255,255,255,0.1);
 }
 
-.cambridge-list li:before {
+.method-list li:before {
     content: "✓";
     position: absolute;
     left: 0;
@@ -923,7 +923,7 @@ section {
     opacity: 0.9;
 }
 
-.footer-cambridge {
+.footer-method {
     font-size: 0.9rem;
     opacity: 0.7;
 }
@@ -978,7 +978,7 @@ section {
     }
 
     .hero-grid,
-    .cambridge-content,
+    .method-content,
     .contact-wrapper,
     .footer-content {
         grid-template-columns: 1fr;
